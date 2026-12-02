@@ -83,6 +83,14 @@ $route['admin/Ekspedisi/tambah_aksi'] = 'administrator/Ekspedisi2422500073_contr
 $route['admin/Ekspedisi/edit/(:num)'] = 'administrator/Ekspedisi2422500073_controller/edit/$1';
 $route['admin/Ekspedisi/update_aksi'] = 'administrator/Ekspedisi2422500073_controller/update_aksi';
 $route['admin/Ekspedisi/hapus/(:num)'] = 'administrator/Ekspedisi2422500073_controller/hapus/$1';
-// Route Produk ecom
+#ecom
 $route['produk'] = 'produk_controller/detail';
 $route['produk/(:num)'] = 'produk_controller/detail/$1';
+#Keranjang
+$route['keranjang'] = 'keranjang_controller/index';
+$route['keranjang/tambah'] = 'keranjang_controller/tambah';
+$route['keranjang/ubah'] = 'keranjang_controller/ubah_keranjang';
+$route['keranjang/hapus'] = 'keranjang_controller/hapus_produk_keranjang';
+#Pesanan
+$route['pesanan'] = 'pesanan_controller/index';
+$route['pesanan/tambah'] = 'pesanan_controller/tambah_pesanan';
